@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: application-lab6
+Version: 0.1.0
+Summary: Інтернет-магазин для лабораторної роботи №6
+Requires-Python: >=3.10
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
+Requires-Dist: pytest-cov>=5; extra == "dev"
+Requires-Dist: hypothesis>=6.100; extra == "dev"
