@@ -1,9 +1,0 @@
-Metadata-Version: 2.4
-Name: lab-06-shop-testing
-Version: 1.0.0
-Requires-Python: >=3.11
-Provides-Extra: test
-Requires-Dist: pytest>=8.0; extra == "test"
-Requires-Dist: pytest-cov>=5.0; extra == "test"
-Requires-Dist: pytest-asyncio>=0.24; extra == "test"
-Requires-Dist: hypothesis>=6.100; extra == "test"
